@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&family=Outfit:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #e8511b;
+  --color-brand-teal: #22c5bd;
+  --color-brand-charcoal: #333333;
+  --font-sans: "Tajawal", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Cairo", "Tajawal", sans-serif;
+  --font-latin: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f4f4f2;
+  color: var(--color-brand-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.font-latin {
+  font-family: var(--font-latin);
+}
+
+.tracking-widest-latin {
+  letter-spacing: 0.35em;
+}
+
+/* subtle paper-grain feel for light sections */
+.paper-texture {
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(232, 81, 27, 0.04), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(34, 197, 189, 0.05), transparent 45%),
+    linear-gradient(180deg, #fbfbfa 0%, #f2f2ef 100%);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-soft {
+  animation: floatSoft 6s ease-in-out infinite;
+}
